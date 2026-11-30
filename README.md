@@ -68,7 +68,7 @@ embedded control, robotics and vehicle testing. Development engineer, M.Sc. stud
 <div align="center">
 
 <a href="https://github.com/firas699/Autonomes_Fahren_mbedOS_ARMCortexM3"><img src="./profile/pin-Autonomes_Fahren_mbedOS_ARMCortexM3.svg" alt="Autonomous Model Vehicle" /></a>
-<a href="https://github.com/firas699/Thermisches_Bremssimulations-Tool_Paython_Streamlit"><img src="./profile/pin-Thermisches_Bremssimulations-Tool_Paython_Streamlit.svg" alt="Thermal Brake Simulation" /></a>
+<a href="https://github.com/firas699/brake-disc-thermo-mechanical-drive-cycle-simulator?tab=readme-ov-file#11-results-and-assessment"><img src="./profile/pin-Thermisches_Bremssimulations-Tool_Paython_Streamlit.svg" alt="Thermal Brake Simulation" /></a>
 <a href="https://github.com/firas699/Tempomat_Folgefahrt_Simulink_Matlab"><img src="./profile/pin-Tempomat_Folgefahrt_Simulink_Matlab.svg" alt="Adaptive Cruise Control" /></a>
 <a href="https://github.com/firas699/Airport_Manager_Airplane_Checking"><img src="./profile/pin-Airport_Manager_Airplane_Checking.svg" alt="Airport Manager" /></a>
 
